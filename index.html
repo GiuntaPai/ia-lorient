@@ -131,7 +131,13 @@
         /* Réalisations */
         .real-intro { padding: 100px 0 56px; background: var(--noir); }
         .real-intro .lead { max-width: 760px; }
-        .famille { padding: 76px 0 36px; }
+        .real-intro.avec-onglets { padding-bottom: 0; }
+        .onglets { display: flex; gap: 8px; margin-top: 48px; border-bottom: 1px solid var(--ligne); overflow-x: auto; scrollbar-width: none; scroll-margin-top: 90px; }
+        .onglets button { font: inherit; font-size: 16px; font-weight: 600; color: var(--doux); background: var(--surface); border: 1px solid var(--ligne); border-bottom: none; border-radius: 10px 10px 0 0; padding: 14px 26px; cursor: pointer; white-space: nowrap; position: relative; top: 1px; }
+        .onglets button:hover { color: var(--texte); }
+        .onglets button[aria-selected="true"] { color: var(--texte); background: var(--noir); border-top: 3px solid var(--sable); padding-top: 12px; }
+        .bio p { text-align: justify; hyphens: auto; }
+        .onglets .court { display: none; }
         .bande-photo { position: relative; min-height: min(80vh, 720px); display: flex; align-items: center; background: var(--noir) var(--photo) center / cover no-repeat; }
         .bande-photo h3 { font-size: clamp(34px, 3.6vw, 54px); }
         .bande-photo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,15,22,.94) 0%, rgba(10,15,22,.78) 38%, rgba(10,15,22,.15) 72%, rgba(10,15,22,0) 100%); }
@@ -317,7 +323,10 @@
             .cartes, .offres .grille, .etapes, .avis-grille { grid-template-columns: 1fr; }
             .avis { padding: 0 0 72px; }
             .real-intro { padding: 72px 0 40px; }
-            .famille { padding: 56px 0 28px; }
+            .onglets { margin-top: 32px; gap: 6px; }
+            .onglets button { font-size: 15px; padding: 11px 15px; }
+            .onglets button[aria-selected="true"] { padding-top: 9px; }
+            .onglets .long { display: none; } .onglets .court { display: inline; }
             .contact { padding: 80px 0; }
         }
     </style>
@@ -353,7 +362,7 @@
             <p class="joindre">Réponse sous 24 h ouvrées · <a href="tel:+33652759581">06 52 75 95 81</a> · <a class="js-contact" href="mailto:paulgiunta@ia-lorient.fr">paulgiunta@ia-lorient.fr</a></p>
         </div>
         <figure class="portrait">
-            <img src="images/paul-giunta.webp" alt="Paul Giunta, automaticien à Lorient" width="851" height="1000" loading="eager" fetchpriority="high">
+            <img src="images/paul-giunta.webp?v=20261204" alt="Paul Giunta, automaticien à Lorient" width="851" height="1000" loading="eager" fetchpriority="high">
         </figure>
     </div>
     <div class="parcours">
@@ -396,7 +405,7 @@
                     <li><b>Dans vos locaux</b>, sur vos postes de travail, à Lorient et dans le Pays de Lorient</li>
                     <li><b>Seul ou en équipe</b>, jusqu'à 4 collaborateurs</li>
                     <li><b>Premier mois de Claude offert</b> (l'IA de la société Anthropic), déduit de votre facture</li>
-                    <li><b>15 jours de suivi</b> après la journée, pour répondre à toutes vos questions</li>
+                    <li><b>15 jours de suivi</b>, soit deux semaines après la journée, pour répondre à toutes vos questions</li>
                 </ul>
                 <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
                 <p class="note">TVA non applicable, art. 293 B du CGI</p>
@@ -436,7 +445,7 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M12 7v5M9.5 10l2.5 2.5 2.5-2.5"/></svg><span class="heure">9 h</span><b>Installation</b><span>J'installe Claude ou ChatGPT sur vos postes de travail, sur un compte à votre nom. Je le règle sur votre activité : vos documents, votre façon d'écrire, vos tarifs…</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="heure">11 h</span><b>Prise en main</b><span>Vous apprenez à formuler vos demandes, sur des cas concrets de votre activité.</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 00-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 005.2-5.2L15 12l-3-3z"/></svg><span class="heure">14 h</span><b>Votre solution</b><span>Nous mettons en place ensemble la solution choisie, puis vous la testez vous-même, avec moi.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6l2 2h8v10H4z"/><path d="M9.5 14l2 2 3.5-4"/></svg><span class="heure">17 h</span><b>Ce que vous conservez</b><span>L'outil installé et réglé, la solution en service, une fiche de synthèse des grandes étapes, et 15 jours de suivi pour répondre à toutes vos questions et demandes.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6l2 2h8v10H4z"/><path d="M9.5 14l2 2 3.5-4"/></svg><span class="heure">17 h</span><b>Ce que vous conservez</b><span>L'outil installé et réglé, la solution en service, une fiche de synthèse des grandes étapes, et 15 jours de suivi, soit deux semaines après la journée, pour répondre à toutes vos questions et demandes.</span></li>
         </ol>
     </div>
 </section>
@@ -473,26 +482,24 @@
     </div>
 </section>
 
-<section class="real-intro" id="realisations">
+<section class="real-intro avec-onglets" id="realisations">
     <div class="wrap">
         <p class="kicker">Mes offres personnalisées</p>
         <h2>Des solutions déjà en service chez mes clients, adaptées à votre activité</h2>
-        <p class="lead">Voici des exemples de ce que j'ai déjà mis en place chez mes clients. Si l'un d'eux vous intéresse, je l'adapte à votre façon de travailler et je le déploie pour vous. Vous le payez en une seule fois et il vous appartient ; le prix est fixé sur devis, avant de commencer.</p>
+        <p class="lead">Voici des exemples de ce que j'ai déjà mis en place chez mes clients. Si l'un d'eux vous intéresse, je l'adapte à votre façon de travailler et je le déploie pour vous. Vous le payez en une seule fois et il vous appartient : le prix est fixé sur devis, avant de commencer.</p>
+        <div class="onglets" role="tablist" aria-label="Mes offres personnalisées">
+            <button type="button" role="tab" id="onglet-web" aria-controls="sur-le-web" aria-selected="true">Sur le web</button>
+            <button type="button" role="tab" id="onglet-crm" aria-controls="crm" aria-selected="false"><span class="long">CRM et relation client</span><span class="court">CRM</span></button>
+            <button type="button" role="tab" id="onglet-dev" aria-controls="developpement" aria-selected="false"><span class="long">Développement commercial</span><span class="court">Développement</span></button>
+        </div>
     </div>
 </section>
 
-<section class="real-intro famille" id="sur-le-web">
-    <div class="wrap">
-        <p class="kicker">Mes offres personnalisées · 1 sur 3</p>
-        <h2>Sur le web</h2>
-        <p class="lead">Votre présence en ligne : une boutique ou un site à votre nom.</p>
-    </div>
-</section>
-
+<div class="panneau" id="sur-le-web" role="tabpanel" aria-labelledby="onglet-web">
 <section class="bande-photo" style="--photo: url('images/boutique-cafe.webp')" aria-label="Boutique e-commerce générée">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">01 · E-commerce · boutique Shopify</p>
+            <p class="kicker">E-commerce · boutique Shopify</p>
             <h3>Une boutique Shopify complète, créée grâce à mes outils d'IA</h3>
             <p>Vous me transmettez quelques documents : une page qui vous plaît, une fiche produit, le ton de votre marque. Grâce à mes développements en IA, je crée votre boutique Shopify complète : chaque produit reçoit sa fiche, une photo par couleur, et des images dont les textes sont traduits dans la langue de votre boutique.</p>
             <ul class="points">
@@ -512,10 +519,10 @@
     </div>
 </section>
 
-<section class="bande-photo" style="--photo: url('images/real-site.webp')" aria-label="Votre propre site web">
+<section class="bande-photo" style="--photo: url('images/real-site.webp?v=20261204')" aria-label="Votre propre site web">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">02 · Site web</p>
+            <p class="kicker">Site web</p>
             <h3>Votre propre site web</h3>
             <p>Un site propre et rapide, à votre nom, hébergé sur votre compte. Pas de constructeur à abonnement : un site que vous possédez pour de bon, livré avec de quoi le faire évoluer vous-même.</p>
             <ul class="points">
@@ -533,19 +540,13 @@
         <figure><img src="galerie/01b_site_electricien_mobile.webp" srcset="galerie/01b_site_electricien_mobile_m.webp 960w, galerie/01b_site_electricien_mobile.webp 1920w" sizes="(max-width: 900px) 85vw, 35vw" alt="Site d'un électricien fictif sur téléphone, avec appel et demande de devis" loading="lazy"><figcaption>Un artisan sur téléphone : appel en un geste, devis en trois questions (exemple fictif)</figcaption></figure>
     </div>
 </section>
+</div>
 
-<section class="real-intro famille" id="crm">
-    <div class="wrap">
-        <p class="kicker">Mes offres personnalisées · 2 sur 3</p>
-        <h2>CRM et relation client</h2>
-        <p class="lead">Le suivi de vos clients et de vos ventes, mis à jour sans ressaisie.</p>
-    </div>
-</section>
-
+<div class="panneau" id="crm" role="tabpanel" aria-labelledby="onglet-crm">
 <section class="bande-photo" style="--photo: url('images/real-agence.webp')" aria-label="Suivi commercial et boutons GoHighLevel">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">03 · Agence commerciale · CRM</p>
+            <p class="kicker">Agence commerciale · CRM</p>
             <h3>Un suivi commercial qui se met à jour seul</h3>
             <p>Appels, ventes et tableaux de bord par commercial se mettent à jour tout seuls. Et sur la fiche de chaque client, dans GoHighLevel, des boutons pour changer un statut, enregistrer une action ou lancer un suivi : un clic, au lieu des allers-retours et des copier-coller.</p>
             <ul class="points">
@@ -566,7 +567,7 @@
 <section class="bande-photo" style="--photo: url('images/real-crm.webp')" aria-label="Le CRM qui vous dit quoi faire le matin">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">04 · Conseil · HubSpot</p>
+            <p class="kicker">Conseil · HubSpot</p>
             <h3>Le CRM qui vous dit quoi faire le matin</h3>
             <p>Vous ouvrez votre CRM et tout est déjà là : qui relancer aujourd'hui, pourquoi ce contact compte, où en est l'échange, quand vous lui avez écrit pour la dernière fois. Plus de listes Excel ni de mémoire : la prochaine étape ne se perd plus.</p>
             <ul class="points">
@@ -582,7 +583,7 @@
 <section class="bande-photo" style="--photo: url('images/real-coachs.webp')" aria-label="Suivi client pour coachs">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">05 · Coaching · suivi client automatisé</p>
+            <p class="kicker">Coaching · suivi client automatisé</p>
             <h3>Pour les coachs : le suivi de vos clients, automatisé</h3>
             <p>Dès qu'un nouveau client s'inscrit, il reçoit sur WhatsApp un programme personnalisé, mis en page à vos couleurs, puis un bilan chaque semaine. Vous accompagnez davantage de clients sans y consacrer vos soirées.</p>
             <ul class="points">
@@ -599,25 +600,20 @@
         <figure><img src="galerie/04a_coach_whatsapp_pdf.webp" srcset="galerie/04a_coach_whatsapp_pdf_m.webp 960w, galerie/04a_coach_whatsapp_pdf.webp 1920w" sizes="(max-width: 900px) 85vw, 70vw" alt="Conversation WhatsApp d'un coach fictif et programme personnalisé en PDF" loading="lazy"><figcaption>Le programme part sur WhatsApp, le bilan revient le vendredi (exemple fictif)</figcaption></figure>
     </div>
 </section>
+</div>
 
-<section class="real-intro famille" id="developpement">
-    <div class="wrap">
-        <p class="kicker">Mes offres personnalisées · 3 sur 3</p>
-        <h2>Développement commercial</h2>
-        <p class="lead">Trouver de nouveaux clients, sans y consacrer vos journées.</p>
-    </div>
-</section>
-
+<div class="panneau" id="developpement" role="tabpanel" aria-labelledby="onglet-dev">
 <section class="bande-photo" style="--photo: url('images/real-prospection.webp')" aria-label="Une machine de prospection">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">06 · Prospection</p>
+            <p class="kicker">Prospection</p>
             <h3>Une machine de prospection</h3>
             <p>Identification des entreprises ciblées, recherche et vérification des contacts, préparation des envois. Un flux régulier de prospects qualifiés, sans passer des heures à chercher, et du temps pour vous concentrer sur la vente.</p>
             <a class="btn js-contact" data-product="Machine de prospection" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Prospection">Demander un devis</a>
         </div>
     </div>
 </section>
+</div>
 
 <section class="offres">
     <div class="wrap">
@@ -751,6 +747,34 @@
       document.body.removeChild(t);
     }
   });
+})();
+</script>
+<script>
+(function () {
+  var onglets = Array.prototype.slice.call(document.querySelectorAll('.onglets [role="tab"]'));
+  if (!onglets.length) return;
+  var barre = document.querySelector('.onglets'), ids = onglets.map(function (o) { return o.getAttribute('aria-controls'); });
+  function montrer(id, defiler) {
+    onglets.forEach(function (o) {
+      var actif = o.getAttribute('aria-controls') === id;
+      o.setAttribute('aria-selected', actif ? 'true' : 'false'); o.tabIndex = actif ? 0 : -1;
+      document.getElementById(o.getAttribute('aria-controls')).hidden = !actif;
+    });
+    if (defiler) barre.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  onglets.forEach(function (o, i) {
+    o.addEventListener('click', function () { montrer(ids[i], false); history.replaceState(null, '', '#' + ids[i]); });
+    o.addEventListener('keydown', function (e) {
+      var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return;
+      var j = (i + k + onglets.length) % onglets.length; onglets[j].focus(); montrer(ids[j], false);
+    });
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    var id = a.getAttribute('href').slice(1); if (ids.indexOf(id) === -1) return;
+    a.addEventListener('click', function (e) { e.preventDefault(); montrer(id, true); history.replaceState(null, '', '#' + id); });
+  });
+  var h = location.hash.slice(1), connu = ids.indexOf(h) !== -1;
+  montrer(connu ? h : ids[0], connu);
 })();
 </script>
 </body>
