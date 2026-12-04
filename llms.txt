@@ -12,7 +12,7 @@ IA Lorient is a freelance automation and AI service based in Lorient, Brittany, 
 6. Prospecting: finding target companies, finding and checking contacts, preparing outreach.
 Also built to measure: custom CRM, automated business documents, auto-updating dashboards, connections between tools, AI for lead qualification and content, smart alerts.
 
-## Fixed-price offer: the AI day at your premises (La journée IA chez vous)
+## Fixed-price offer: the AI day at your premises (La journée IA dans vos locaux)
 One day on site (7 hours), in Lorient and the Pays de Lorient: Paul installs Claude on the client's computer, on an account in the client's name, sets it up for the business (documents, writing style, prices), trains the owner or a team of up to 4 people on their real cases, and sets up one working solution chosen before the day (answering quote requests, emails and follow-ups, summarising contracts, product pages, tidying spreadsheets). Price: 350 EUR for the day, fixed, no VAT (art. 293 B du CGI). The first month of Claude is offered (deducted from the invoice), then about 20 EUR per month in the client's name, no commitment. 15 days of questions after the day. Details: https://ia-lorient.fr/#journee
 
 ## Pricing

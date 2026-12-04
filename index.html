@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formation IA et automatisation à Lorient pour TPE et PME | Paul Giunta</title>
-    <meta name="description" content="Une journée dans vos locaux à Lorient : j'installe l'IA sur votre poste de travail, nous mettons en place votre première solution, vous savez vous en servir le soir. 350 €, TVA non applicable. Automatisation pour TPE et PME du Morbihan et de Bretagne, sur devis.">
+    <meta name="description" content="Une journée dans vos locaux à Lorient : j'installe l'IA sur votre poste de travail, nous mettons en place votre première solution, vous savez vous en servir en fin de journée. 350 €, TVA non applicable. Automatisation pour TPE et PME du Morbihan et de Bretagne, sur devis.">
     <link rel="canonical" href="https://ia-lorient.fr">
-    <meta property="og:title" content="La journée IA chez vous, à Lorient · Paul Giunta">
+    <meta property="og:title" content="La journée IA dans vos locaux, à Lorient · Paul Giunta">
     <meta property="og:description" content="En une journée, l'IA est installée dans votre entreprise, avec une première solution en service. 350 €, premier mois de Claude offert. TPE et PME de Lorient, du Morbihan et de Bretagne.">
     <meta property="og:url" content="https://ia-lorient.fr">
     <meta property="og:type" content="website">
@@ -40,7 +40,7 @@
         "priceRange": "350 € la journée IA, automatisations sur devis",
         "makesOffer": [{
             "@type": "Offer",
-            "name": "La journée IA chez vous",
+            "name": "La journée IA dans vos locaux",
             "description": "Une journée dans les locaux de l'entreprise : installation de Claude sur le poste, prise en main sur les vrais cas du client, mise en place d'une solution choisie avant la journée. Premier mois de Claude offert, 15 jours de suivi ensuite.",
             "price": "350",
             "priceCurrency": "EUR",
@@ -90,6 +90,9 @@
         .top nav { display: flex; gap: 26px; margin-left: auto; }
         .top nav a { text-decoration: none; color: var(--doux); font-size: 15px; }
         .top nav a:hover { color: var(--texte); }
+        .top nav a, .top .btn { white-space: nowrap; }
+        @media (max-width: 1240px) { .top nav { gap: 16px; } .top nav a { font-size: 14px; } }
+        @media (max-width: 1080px) { .top nav { display: none; } .top .btn { margin-left: auto; } }
         .top .btn { padding: 10px 18px; font-size: 15px; }
 
         /* Qui je suis */
@@ -128,6 +131,7 @@
         /* Réalisations */
         .real-intro { padding: 100px 0 56px; background: var(--noir); }
         .real-intro .lead { max-width: 760px; }
+        .famille { padding: 76px 0 36px; }
         .bande-photo { position: relative; min-height: min(80vh, 720px); display: flex; align-items: center; background: var(--noir) var(--photo) center / cover no-repeat; }
         .bande-photo h3 { font-size: clamp(34px, 3.6vw, 54px); }
         .bande-photo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,15,22,.94) 0%, rgba(10,15,22,.78) 38%, rgba(10,15,22,.15) 72%, rgba(10,15,22,0) 100%); }
@@ -313,6 +317,7 @@
             .cartes, .offres .grille, .etapes, .avis-grille { grid-template-columns: 1fr; }
             .avis { padding: 0 0 72px; }
             .real-intro { padding: 72px 0 40px; }
+            .famille { padding: 56px 0 28px; }
             .contact { padding: 80px 0; }
         }
     </style>
@@ -323,24 +328,25 @@
     <div class="wrap">
         <a class="marque" href="#qui">Paul Giunta<span>IA Lorient</span></a>
         <nav>
-            <a href="#qui">Qui je suis</a>
+            <a href="#qui">Qui suis-je</a>
             <a href="#journee">La journée IA</a>
-            <a href="#realisations">Réalisations</a>
-            <a href="#methode">Méthode</a>
+            <a href="#sur-le-web">Sur le web</a>
+            <a href="#crm">CRM</a>
+            <a href="#developpement">Développement commercial</a>
             <a href="#questions">Questions</a>
         </nav>
-        <a class="btn js-contact" data-product="La journée IA chez vous" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20chez%20vous">Réserver une journée</a>
+        <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
     </div>
 </header>
 
 <section class="hero" id="qui">
     <div class="wrap">
         <div class="hero-txt">
-            <p class="kicker">Lorient · formation IA · 1&nbsp;journée chez vous</p>
-            <h1>Formation IA à Lorient, en une journée chez vous.</h1>
-            <p class="lead">Je viens dans vos locaux, j'installe Claude ou ChatGPT sur votre poste de travail et nous le mettons au travail sur vos devis, vos mails et vos relances. Le soir, vous savez vous en servir de manière autonome. 350 € la journée de 7 heures, jusqu'à 4 personnes.</p>
+            <p class="kicker">Lorient · formation IA · 1&nbsp;journée dans vos locaux</p>
+            <h1>Formation IA à Lorient, en une journée dans vos locaux.</h1>
+            <p class="lead">Je me déplace dans votre entreprise et j'installe Claude ou ChatGPT sur vos postes de travail. Nous l'activons ensemble pour automatiser les tâches répétitives de votre choix. En fin de journée, vous savez vous en servir de manière autonome. Cette prestation vous est facturée 350&nbsp;€, TVA non applicable, pour une journée de 7 heures et jusqu'à 4 collaborateurs.</p>
             <div class="ctas">
-                <a class="btn js-contact" data-product="La journée IA chez vous" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20chez%20vous">Réserver une journée</a>
+                <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
                 <a class="btn btn-ghost" href="#realisations">Et pour automatiser ensuite</a>
             </div>
             <p class="preuve"><span class="etoiles" aria-hidden="true">★★★★★</span> <a href="https://www.upwork.com/freelancers/~013a14ee137dd608b3" target="_blank" rel="noopener">4 avis sur Upwork, tous à 5 sur 5 · Top Rated</a></p>
@@ -352,22 +358,22 @@
     </div>
     <div class="parcours">
         <div class="wrap">
-            <div><b>Naval Group</b><span>Chef de projet et Business Analyst, 3 ans, sur des systèmes critiques</span></div>
-            <div><b>Philips</b><span>Manager d'une équipe de 6, à distance</span></div>
-            <div><b>Booking.com</b><span>Accompagnement de 50 hôtels par jour</span></div>
+            <div><b>Naval Group</b><span>Chef de projet et Business Analyst, 3 ans sur des systèmes critiques</span></div>
+            <div><b>Philips</b><span>Manager d'une équipe de 6 personnes au service client</span></div>
+            <div><b>Booking.com</b><span>Accompagnement de 50 hôteliers par jour</span></div>
             <div><b><a href="https://www.upwork.com/freelancers/~013a14ee137dd608b3" target="_blank" rel="noopener" style="text-decoration:none">Upwork ↗</a></b><span>Top Rated, clients en France et à l'étranger</span></div>
         </div>
     </div>
 </section>
 
-<section class="bande-photo" id="journee" style="--photo: url('images/journee-ia.webp')" aria-label="La journée IA chez vous">
+<section class="bande-photo" id="journee" style="--photo: url('images/journee-ia.webp')" aria-label="La journée IA dans vos locaux">
     <div class="wrap">
         <div class="txt">
             <p class="kicker">Nouveau · installation et formation · 1&nbsp;journée</p>
-            <h2>En une journée, l'IA est installée chez vous et votre solution est en place.</h2>
-            <p>Je viens dans vos locaux, à Lorient et dans le Pays de Lorient. Le matin, j'installe l'outil sur votre poste de travail et je le règle sur votre activité. L'après-midi, nous mettons en place ensemble votre solution, sur une tâche de votre quotidien. Le soir, vous savez vous en servir de manière autonome.</p>
+            <h2>En une journée, l'IA est installée dans vos locaux et votre solution est en place.</h2>
+            <p>Je me déplace dans votre entreprise, à Lorient et dans le Pays de Lorient. Le matin, j'installe l'outil sur vos postes de travail et je le règle sur votre activité. L'après-midi, nous mettons en place ensemble votre solution, sur une tâche de votre quotidien. En fin de journée, vous savez vous en servir de manière autonome.</p>
             <span class="devis">350 € la journée de 7 heures, prix fixe, TVA non applicable</span><br>
-            <a class="btn js-contact" data-product="La journée IA chez vous" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20chez%20vous">Réserver une journée</a>
+            <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
         </div>
     </div>
 </section>
@@ -379,20 +385,20 @@
                 <p class="pourquoi"><strong>Vos clients, vos fournisseurs et vos concurrents s'y mettent.</strong> L'IA n'est plus une curiosité : elle entre dans le travail de tous les jours, dans les grandes entreprises comme chez l'artisan d'à côté. Une entreprise qui sait s'en servir répond plus vite, rédige mieux et passe moins de temps sur l'administratif.</p>
                 <ul class="raisons">
                     <li><b>Vos clients s'y habituent</b><span>De plus en plus de personnes posent leurs questions à une IA avant d'appeler une entreprise. Ils attendent une réponse rapide et claire.</span></li>
-                    <li><b>Vos concurrents gagnent du temps</b><span>Un devis envoyé le jour même, un mail bien tourné, une relance qui part : celui qui s'équipe répond avant vous.</span></li>
-                    <li><b>Le travail change</b><span>Savoir se servir de l'IA devient une compétence de base, comme la rédaction et l'envoi d'un mail il y a vingt ans. Vous former maintenant, c'est prendre de l'avance, plutôt que de rattraper votre retard plus tard.</span></li>
+                    <li><b>Vos concurrents gagnent du temps</b><span>Un devis envoyé le jour même, un e-mail soigné, une relance qui part à temps : l'entreprise équipée répond avant vous.</span></li>
+                    <li><b>Le travail change</b><span>Savoir se servir de l'IA devient une compétence de base, comme la rédaction et l'envoi d'un mail il y a vingt ans. Vous former maintenant, c'est prendre de l'avance.</span></li>
                 </ul>
-                <p class="pourquoi suite">Vous n'avez pas besoin de tout comprendre à l'IA. Il vous faut un outil bien réglé, sur votre poste, et quelqu'un qui vous accompagne sur vos propres dossiers. C'est l'objet de cette journée.</p>
+                <p class="pourquoi suite"><strong>Ce que vous y gagnez : du temps chaque jour, des clients mieux servis et davantage de disponibilité pour votre métier.</strong> Vous n'avez pas besoin de tout comprendre à l'IA : il vous faut un outil bien réglé sur vos postes de travail, et quelqu'un qui vous accompagne sur vos propres dossiers. C'est l'objet de cette journée de formation.</p>
             </div>
             <aside class="prix" aria-label="Prix de la journée IA">
                 <p class="montant">350 €<small>la journée de 7 heures, prix fixe</small></p>
                 <ul>
-                    <li><b>Chez vous</b>, sur votre poste de travail, à Lorient et dans le Pays de Lorient</li>
-                    <li><b>Seul ou en équipe</b>, jusqu'à 4 personnes</li>
+                    <li><b>Dans vos locaux</b>, sur vos postes de travail, à Lorient et dans le Pays de Lorient</li>
+                    <li><b>Seul ou en équipe</b>, jusqu'à 4 collaborateurs</li>
                     <li><b>Premier mois de Claude offert</b> (l'IA de la société Anthropic), déduit de votre facture</li>
-                    <li><b>15 jours de suivi</b> après la journée</li>
+                    <li><b>15 jours de suivi</b> après la journée, pour répondre à toutes vos questions</li>
                 </ul>
-                <a class="btn js-contact" data-product="La journée IA chez vous" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20chez%20vous">Réserver une journée</a>
+                <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
                 <p class="note">TVA non applicable, art. 293 B du CGI</p>
             </aside>
         </div>
@@ -409,27 +415,28 @@
                 </div>
             </figure>
             <div class="exemples">
-                <h3>Ce que nous pouvons mettre en place ce jour-là</h3>
+                <h3>Ce que nous pouvons mettre en place ensemble ce jour-là</h3>
                 <ul>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Répondre aux demandes de devis</li>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Écrire les mails, les relances et les réponses aux avis</li>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Résumer un contrat, un appel d'offres, un courrier</li>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Préparer les publications et les fiches de vos produits</li>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mettre de l'ordre dans un tableau de données chiffrées</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Étudier toute autre tâche répétitive propre à votre activité</li>
                 </ul>
             </div>
         </div>
         <div class="photos">
             <figure><img src="images/journee-atelier.webp" alt="Un menuisier à son établi, devant son ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Dans votre atelier, votre boutique ou votre bureau : nous travaillons sur votre poste.</figcaption></figure>
-            <figure><img src="images/journee-equipe.webp" alt="Trois collègues d'une petite entreprise autour d'un ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Seul ou avec votre équipe, jusqu'à 4 personnes.</figcaption></figure>
+            <figure><img src="images/journee-equipe.webp" alt="Trois collègues d'une petite entreprise autour d'un ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Seul ou avec votre équipe, jusqu'à 4 collaborateurs.</figcaption></figure>
         </div>
-        <h3>Le déroulé de votre journée</h3>
+        <h3>Le déroulé d'une journée type</h3>
         <ol class="etapes">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span class="heure">Avant</span><b>Nous choisissons votre solution</b><span>Un échange gratuit. Vous me dites ce qui vous prend le plus de temps : devis, mails, plannings, réponses aux clients… Nous choisissons ensemble la solution à mettre en place le jour J.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M12 7v5M9.5 10l2.5 2.5 2.5-2.5"/></svg><span class="heure">9 h</span><b>Installation</b><span>J'installe Claude sur votre poste, sur un compte à votre nom. Je le règle sur votre activité : vos documents, votre façon d'écrire, vos tarifs…</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="heure">11 h</span><b>Prise en main</b><span>Vous apprenez à lui demander ce que vous voulez, sur des cas concrets de votre activité, pas sur des exemples d'école.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span class="heure">Avant</span><b>Nous choisissons votre solution</b><span>Un échange gratuit, par téléphone ou par e-mail. Vous m'indiquez ce qui vous prend le plus de temps : devis, e-mails, plannings, réponses aux clients… Nous choisissons ensemble la solution à mettre en place le jour J.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M12 7v5M9.5 10l2.5 2.5 2.5-2.5"/></svg><span class="heure">9 h</span><b>Installation</b><span>J'installe Claude ou ChatGPT sur vos postes de travail, sur un compte à votre nom. Je le règle sur votre activité : vos documents, votre façon d'écrire, vos tarifs…</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="heure">11 h</span><b>Prise en main</b><span>Vous apprenez à formuler vos demandes, sur des cas concrets de votre activité.</span></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 00-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 005.2-5.2L15 12l-3-3z"/></svg><span class="heure">14 h</span><b>Votre solution</b><span>Nous mettons en place ensemble la solution choisie, puis vous la testez vous-même, avec moi.</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6l2 2h8v10H4z"/><path d="M9.5 14l2 2 3.5-4"/></svg><span class="heure">17 h</span><b>Ce que vous conservez</b><span>L'outil installé et réglé, la solution en service, une fiche d'une page pour refaire les gestes, et 15 jours de suivi pour répondre à vos questions.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6l2 2h8v10H4z"/><path d="M9.5 14l2 2 3.5-4"/></svg><span class="heure">17 h</span><b>Ce que vous conservez</b><span>L'outil installé et réglé, la solution en service, une fiche de synthèse des grandes étapes, et 15 jours de suivi pour répondre à toutes vos questions et demandes.</span></li>
         </ol>
     </div>
 </section>
@@ -443,7 +450,7 @@
         </div>
         <div>
             <p>Pendant trois ans, j'ai été chef de projet et Business Analyst pour Naval Group, sur des systèmes où une erreur ne pardonne pas. J'en ai gardé une obsession : <strong>des systèmes fiables, documentés, qui ne dépendent pas de la mémoire d'une personne.</strong></p>
-            <p>Aujourd'hui, je mets cette exigence au service des TPE et PME de Lorient : comprendre votre besoin, proposer une solution simple, la mettre en place, et vous former dessus. Pas de jargon, pas de complexité inutile.</p>
+            <p>Aujourd'hui, je mets cette exigence au service des TPE et PME de Lorient : comprendre votre besoin, proposer une solution simple, la mettre en place et vous former à ces nouvelles solutions.</p>
             <p>J'interviens à Lorient, Lanester, Hennebont, Quimperlé, Ploemeur et dans tout le Pays de Lorient.</p>
         </div>
     </div>
@@ -468,55 +475,70 @@
 
 <section class="real-intro" id="realisations">
     <div class="wrap">
-        <p class="kicker">Réalisations</p>
-        <h2>Des exemples déjà en service, adaptés à votre activité</h2>
-        <p class="lead">Chaque réalisation tourne déjà tous les jours chez un client. Je l'adapte à votre façon de travailler, vous la payez en une seule fois, et elle est à vous. Le prix est fixé sur devis, avant de commencer.</p>
+        <p class="kicker">Mes offres personnalisées</p>
+        <h2>Des solutions déjà en service chez mes clients, adaptées à votre activité</h2>
+        <p class="lead">Voici des exemples de ce que j'ai déjà mis en place chez mes clients. Si l'un d'eux vous intéresse, je l'adapte à votre façon de travailler et je le déploie pour vous. Vous le payez en une seule fois et il vous appartient ; le prix est fixé sur devis, avant de commencer.</p>
+    </div>
+</section>
+
+<section class="real-intro famille" id="sur-le-web">
+    <div class="wrap">
+        <p class="kicker">Mes offres personnalisées · 1 sur 3</p>
+        <h2>Sur le web</h2>
+        <p class="lead">Votre présence en ligne : une boutique ou un site à votre nom.</p>
     </div>
 </section>
 
 <section class="bande-photo" style="--photo: url('images/boutique-cafe.webp')" aria-label="Boutique e-commerce générée">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">01 · E-commerce · boutique générée</p>
-            <h3>Une boutique Shopify complète, montée par mon outil</h3>
-            <p>Vous déposez quelques documents : une page qui vous plaît, une fiche produit, le ton de votre marque. Mon outil monte une boutique Shopify complète, puis chaque produit reçoit sa fiche, une photo par couleur, et des images dont les textes sont traduits dans la langue de votre boutique.</p>
+            <p class="kicker">01 · E-commerce · boutique Shopify</p>
+            <h3>Une boutique Shopify complète, créée grâce à mes outils d'IA</h3>
+            <p>Vous me transmettez quelques documents : une page qui vous plaît, une fiche produit, le ton de votre marque. Grâce à mes développements en IA, je crée votre boutique Shopify complète : chaque produit reçoit sa fiche, une photo par couleur, et des images dont les textes sont traduits dans la langue de votre boutique.</p>
             <ul class="points">
                 <li>Pages, collections et version pour téléphone (le site s'adapte à tous les écrans), construites à partir de vos références</li>
                 <li>Fiches produits rédigées dans la langue de votre boutique</li>
                 <li>Pour chaque couleur, une photo du produit seul sur fond neutre et une photo du produit porté</li>
             </ul>
-            <span class="devis">Sur devis</span><br>
-            <a class="btn js-contact" data-product="Boutique e-commerce générée" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Boutique%20e-commerce%20g%C3%A9n%C3%A9r%C3%A9e">Demander un devis</a>
+            <a class="btn js-contact" data-product="Boutique Shopify complète" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Boutique%20Shopify%20compl%C3%A8te">Demander un devis</a>
         </div>
     </div>
 </section>
-<section class="captures trois" aria-label="Captures d'une boutique montée avec mon outil">
+<section class="captures trois" aria-label="Captures d'une boutique créée avec mes outils">
     <div class="wrap">
-        <figure><img src="galerie/05b_boutique_accueil.webp" srcset="galerie/05b_boutique_accueil_m.webp 960w, galerie/05b_boutique_accueil.webp 1920w" sizes="(max-width: 900px) 85vw, 33vw" alt="Page d'accueil d'une boutique en ligne montée avec mon outil" loading="lazy"><figcaption>Une boutique montée avec mon outil, en ligne aujourd'hui</figcaption></figure>
+        <figure><img src="galerie/05b_boutique_accueil.webp" srcset="galerie/05b_boutique_accueil_m.webp 960w, galerie/05b_boutique_accueil.webp 1920w" sizes="(max-width: 900px) 85vw, 33vw" alt="Page d'accueil d'une boutique en ligne créée avec mes outils" loading="lazy"><figcaption>Une boutique créée avec mes outils, en ligne aujourd'hui</figcaption></figure>
         <figure><img src="galerie/05a_boutique_produit.webp" srcset="galerie/05a_boutique_produit_m.webp 960w, galerie/05a_boutique_produit.webp 1920w" sizes="(max-width: 900px) 85vw, 33vw" alt="Fiche produit d'un sac avec une photo par couleur et des photos portées" loading="lazy"><figcaption>Une fiche produit : une photo par couleur, et des photos du produit porté</figcaption></figure>
         <figure><img src="galerie/05c_boutique_mobile.webp" srcset="galerie/05c_boutique_mobile_m.webp 960w, galerie/05c_boutique_mobile.webp 1920w" sizes="(max-width: 900px) 85vw, 33vw" alt="La même boutique sur téléphone, accueil et fiche produit" loading="lazy"><figcaption>La même boutique sur téléphone</figcaption></figure>
     </div>
 </section>
 
-<section class="bande-photo" style="--photo: url('images/real-coachs.webp')" aria-label="Suivi client pour coachs">
+<section class="bande-photo" style="--photo: url('images/real-site.webp')" aria-label="Votre propre site web">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">02 · Coaching · suivi client</p>
-            <h3>Le suivi des clients d'un coach, automatisé</h3>
-            <p>Dès qu'un nouveau client s'inscrit, il reçoit sur WhatsApp un programme personnalisé, mis en page à vos couleurs. Chaque semaine, il reçoit ensuite son bilan. Vous accueillez plus de clients sans passer vos soirées à écrire.</p>
+            <p class="kicker">02 · Site web</p>
+            <h3>Votre propre site web</h3>
+            <p>Un site propre et rapide, à votre nom, hébergé sur votre compte. Pas de constructeur à abonnement : un site que vous possédez pour de bon, livré avec de quoi le faire évoluer vous-même.</p>
             <ul class="points">
-                <li>Programmes et bilans rédigés par l'IA selon votre méthode, et relus avant chaque envoi</li>
-                <li>Documents PDF à vos couleurs, envoyés au bon client</li>
-                <li>Déjà en production chez un coach : ce n'est pas un prototype</li>
+                <li>Conçu à partir de votre activité réelle, pas d'un gabarit générique</li>
+                <li>Hébergé sur votre propre compte : vous gardez les clés</li>
+                <li>Livré avec un guide simple pour les modifications courantes</li>
             </ul>
-            <span class="devis">Sur devis</span><br>
-            <a class="btn js-contact" data-product="Suivi client pour coachs" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20client%20pour%20coachs">Demander un devis</a>
+            <a class="btn js-contact" data-product="Votre propre site web" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Votre%20propre%20site%20web">Demander un devis</a>
         </div>
     </div>
 </section>
-<section class="captures une" aria-label="Capture du suivi client pour coachs">
+<section class="captures deux" aria-label="Captures de sites web">
     <div class="wrap">
-        <figure><img src="galerie/04a_coach_whatsapp_pdf.webp" srcset="galerie/04a_coach_whatsapp_pdf_m.webp 960w, galerie/04a_coach_whatsapp_pdf.webp 1920w" sizes="(max-width: 900px) 85vw, 70vw" alt="Conversation WhatsApp d'un coach fictif et programme personnalisé en PDF" loading="lazy"><figcaption>Le programme part sur WhatsApp, le bilan revient le vendredi (exemple fictif)</figcaption></figure>
+        <figure><img src="galerie/01a_site_osteo.webp" srcset="galerie/01a_site_osteo_m.webp 960w, galerie/01a_site_osteo.webp 1920w" sizes="(max-width: 900px) 85vw, 60vw" alt="Site d'un cabinet d'ostéopathie fictif, avec ses créneaux de rendez-vous" loading="lazy"><figcaption>Le site d'un cabinet, avec ses créneaux de rendez-vous (exemple fictif)</figcaption></figure>
+        <figure><img src="galerie/01b_site_electricien_mobile.webp" srcset="galerie/01b_site_electricien_mobile_m.webp 960w, galerie/01b_site_electricien_mobile.webp 1920w" sizes="(max-width: 900px) 85vw, 35vw" alt="Site d'un électricien fictif sur téléphone, avec appel et demande de devis" loading="lazy"><figcaption>Un artisan sur téléphone : appel en un geste, devis en trois questions (exemple fictif)</figcaption></figure>
+    </div>
+</section>
+
+<section class="real-intro famille" id="crm">
+    <div class="wrap">
+        <p class="kicker">Mes offres personnalisées · 2 sur 3</p>
+        <h2>CRM et relation client</h2>
+        <p class="lead">Le suivi de vos clients et de vos ventes, mis à jour sans ressaisie.</p>
     </div>
 </section>
 
@@ -529,9 +551,8 @@
             <ul class="points">
                 <li>Un reporting fiable en temps réel, par commercial</li>
                 <li>Installé dans votre compte GoHighLevel, sans changer d'outil</li>
-                <li>Déjà en production chez un client : ce n'est pas un prototype</li>
+                <li>Déjà en service chez un client : ce n'est pas un prototype</li>
             </ul>
-            <span class="devis">Sur devis</span><br>
             <a class="btn js-contact" data-product="Suivi commercial et boutons GoHighLevel" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20commercial%20et%20GoHighLevel">Demander un devis</a>
         </div>
     </div>
@@ -542,33 +563,10 @@
     </div>
 </section>
 
-<section class="bande-photo" style="--photo: url('images/real-site.webp')" aria-label="Votre propre site web">
-    <div class="wrap">
-        <div class="txt">
-            <p class="kicker">04 · Site web</p>
-            <h3>Votre propre site web</h3>
-            <p>Un site propre et rapide, à votre nom, hébergé sur votre compte. Pas de constructeur à abonnement : un site que vous possédez pour de bon, livré avec de quoi le faire évoluer vous-même.</p>
-            <ul class="points">
-                <li>Conçu à partir de votre activité réelle, pas d'un gabarit générique</li>
-                <li>Hébergé sur votre propre compte : vous gardez les clés</li>
-                <li>Livré avec un guide simple pour les modifications courantes</li>
-            </ul>
-            <span class="devis">Sur devis</span><br>
-            <a class="btn js-contact" data-product="Votre propre site web" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Votre%20propre%20site%20web">Demander un devis</a>
-        </div>
-    </div>
-</section>
-<section class="captures deux" aria-label="Captures de sites web">
-    <div class="wrap">
-        <figure><img src="galerie/01a_site_osteo.webp" srcset="galerie/01a_site_osteo_m.webp 960w, galerie/01a_site_osteo.webp 1920w" sizes="(max-width: 900px) 85vw, 60vw" alt="Site d'un cabinet d'ostéopathie fictif, avec ses créneaux de rendez-vous" loading="lazy"><figcaption>Le site d'un cabinet, avec ses créneaux de rendez-vous (exemple fictif)</figcaption></figure>
-        <figure><img src="galerie/01b_site_electricien_mobile.webp" srcset="galerie/01b_site_electricien_mobile_m.webp 960w, galerie/01b_site_electricien_mobile.webp 1920w" sizes="(max-width: 900px) 85vw, 35vw" alt="Site d'un électricien fictif sur téléphone, avec appel et demande de devis" loading="lazy"><figcaption>Un artisan sur téléphone : appel en un geste, devis en trois questions (exemple fictif)</figcaption></figure>
-    </div>
-</section>
-
 <section class="bande-photo" style="--photo: url('images/real-crm.webp')" aria-label="Le CRM qui vous dit quoi faire le matin">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">05 · Conseil · HubSpot</p>
+            <p class="kicker">04 · Conseil · HubSpot</p>
             <h3>Le CRM qui vous dit quoi faire le matin</h3>
             <p>Vous ouvrez votre CRM et tout est déjà là : qui relancer aujourd'hui, pourquoi ce contact compte, où en est l'échange, quand vous lui avez écrit pour la dernière fois. Plus de listes Excel ni de mémoire : la prochaine étape ne se perd plus.</p>
             <ul class="points">
@@ -576,9 +574,37 @@
                 <li>Un tableau du matin : tâches du jour, réponses à traiter, opportunités qui dorment</li>
                 <li>Vos mails suivis tout seuls, un pipeline clair</li>
             </ul>
-            <span class="devis">Sur devis</span><br>
             <a class="btn js-contact" data-product="CRM du matin (HubSpot)" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20CRM%20HubSpot">Demander un devis</a>
         </div>
+    </div>
+</section>
+
+<section class="bande-photo" style="--photo: url('images/real-coachs.webp')" aria-label="Suivi client pour coachs">
+    <div class="wrap">
+        <div class="txt">
+            <p class="kicker">05 · Coaching · suivi client automatisé</p>
+            <h3>Pour les coachs : le suivi de vos clients, automatisé</h3>
+            <p>Dès qu'un nouveau client s'inscrit, il reçoit sur WhatsApp un programme personnalisé, mis en page à vos couleurs, puis un bilan chaque semaine. Vous accompagnez davantage de clients sans y consacrer vos soirées.</p>
+            <ul class="points">
+                <li>Programmes et bilans rédigés par l'IA selon votre méthode, et relus avant chaque envoi</li>
+                <li>Documents PDF à vos couleurs, envoyés au bon client</li>
+                <li>Déjà en service chez un coach : ce n'est pas un prototype</li>
+            </ul>
+            <a class="btn js-contact" data-product="Suivi client pour coachs" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20client%20pour%20coachs">Demander un devis</a>
+        </div>
+    </div>
+</section>
+<section class="captures une" aria-label="Capture du suivi client pour coachs">
+    <div class="wrap">
+        <figure><img src="galerie/04a_coach_whatsapp_pdf.webp" srcset="galerie/04a_coach_whatsapp_pdf_m.webp 960w, galerie/04a_coach_whatsapp_pdf.webp 1920w" sizes="(max-width: 900px) 85vw, 70vw" alt="Conversation WhatsApp d'un coach fictif et programme personnalisé en PDF" loading="lazy"><figcaption>Le programme part sur WhatsApp, le bilan revient le vendredi (exemple fictif)</figcaption></figure>
+    </div>
+</section>
+
+<section class="real-intro famille" id="developpement">
+    <div class="wrap">
+        <p class="kicker">Mes offres personnalisées · 3 sur 3</p>
+        <h2>Développement commercial</h2>
+        <p class="lead">Trouver de nouveaux clients, sans y consacrer vos journées.</p>
     </div>
 </section>
 
@@ -588,7 +614,6 @@
             <p class="kicker">06 · Prospection</p>
             <h3>Une machine de prospection</h3>
             <p>Identification des entreprises ciblées, recherche et vérification des contacts, préparation des envois. Un flux régulier de prospects qualifiés, sans passer des heures à chercher, et du temps pour vous concentrer sur la vente.</p>
-            <span class="devis">Sur devis</span><br>
             <a class="btn js-contact" data-product="Machine de prospection" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Prospection">Demander un devis</a>
         </div>
     </div>
@@ -610,34 +635,20 @@
     </div>
 </section>
 
-<section class="methode" id="methode">
-    <div class="wrap">
-        <p class="kicker">La méthode</p>
-        <h2>Comment ça se passe</h2>
-        <p class="lead">Pas de tunnel de vente, pas de devis à rallonge.</p>
-        <ol class="etapes">
-            <li><b>Vous me contactez</b><span>Vous me dites votre besoin, en deux lignes, par mail ou par téléphone.</span></li>
-            <li><b>On se parle</b><span>Je vous réponds sous 24 h ouvrées. Le premier échange est gratuit et sans engagement.</span></li>
-            <li><b>Le devis</b><span>Je vous montre ce que je livre et je l'adapte à votre activité. Le prix est fixé à ce moment-là, avant de commencer.</span></li>
-            <li><b>C'est à vous</b><span>Pas d'abonnement, pas de dépendance, pas de mauvaise surprise. Je vous forme dessus.</span></li>
-        </ol>
-    </div>
-</section>
-
 <section class="questions" id="questions">
     <div class="wrap">
-        <p class="kicker">Questions directes</p>
-        <h2>Ce que vous vous demandez sûrement</h2>
-        <details><summary>Je n'y connais rien en informatique, la journée IA est-elle pour moi ?</summary><p>Oui, elle est faite pour ça. Nous partons de votre métier et de vos mots, pas du jargon. Si vous savez écrire un mail, vous saurez vous servir de l'outil le soir même.</p></details>
-        <details><summary>Pourquoi Claude plutôt que ChatGPT ?</summary><p>C'est l'outil que j'utilise chaque jour chez mes clients : il écrit bien en français et il travaille sur vos propres documents. Si vous avez déjà ChatGPT ou Copilot, nous faisons la journée avec, la méthode est la même.</p></details>
-        <details><summary>Que se passe-t-il après la journée IA ?</summary><p>Vous gardez l'outil installé, la solution en service et une fiche d'une page. Pendant 15 jours, je vous suis et je réponds à vos questions. L'abonnement à Claude est à votre nom, une vingtaine d'euros par mois, sans engagement : le premier mois est déduit de votre facture. Pour aller plus loin (automatiser, relier vos logiciels), je vous fais un devis, sans obligation.</p></details>
-        <details><summary>Combien ça coûte ?</summary><p>La journée IA chez vous est à prix fixe : 350 € pour 7 heures, TVA non applicable. Pour le reste, le premier échange est gratuit et sans engagement. Ensuite, chaque projet a un devis fixe, établi avant de commencer. Vous savez ce que vous payez avant que je travaille, pas après.</p></details>
-        <details><summary>Est-ce que je vais dépendre de vous ensuite ?</summary><p>Non. Ce que j'installe vous appartient et tourne sur vos comptes, à votre nom. Je documente ce que je livre, je vous forme dessus, et si nous arrêtons de travailler ensemble, tout continue de fonctionner.</p></details>
-        <details><summary>C'est vraiment sans abonnement ?</summary><p>Oui. Vous me payez une fois, pour le travail. Il peut rester des coûts d'hébergement à votre nom selon votre cas (souvent zéro ou quelques euros par mois, chez l'hébergeur, pas chez moi). Je vous dis lesquels avant de commencer, noir sur blanc.</p></details>
-        <details><summary>Et si ça casse un jour ?</summary><p>Les corrections de ce que j'ai livré sont incluses : si quelque chose ne marche pas comme convenu, je le répare, sans facturer. Les évolutions importantes font l'objet d'un devis, annoncé avant, jamais après.</p></details>
-        <details><summary>Mon activité est particulière, ça marchera chez moi ?</summary><p>La base existe et fonctionne déjà, et je l'adapte à votre façon de travailler. Si votre besoin est trop éloigné de ce que je sais bien faire, je vous le dis franchement au premier échange.</p></details>
-        <details><summary>Où vont mes données ?</summary><p>Elles restent dans vos outils, sur vos comptes. Quand une IA intervient, elle est utilisée en mode professionnel : vos données ne servent jamais à entraîner des modèles publics.</p></details>
-        <details><summary>Avec quels outils travaillez-vous ?</summary><p>Vos outils d'abord : l'objectif est de ne pas changer vos habitudes. Côté technique, je travaille notamment avec n8n, Make, Zapier, Claude, OpenAI, Google Sheets, Notion, Airtable et Python.</p></details>
+        <p class="kicker">Questions fréquentes</p>
+        <h2>Ce que vous vous demandez sûrement…</h2>
+        <details><summary>Je ne suis pas à l'aise avec l'informatique : la journée IA est-elle faite pour moi ?</summary><p>Oui, elle est conçue pour cela. Nous partons de votre métier et de votre vocabulaire, sans jargon technique. Si vous savez écrire un e-mail, vous saurez utiliser l'outil dès la fin de la journée.</p></details>
+        <details><summary>Pourquoi Claude plutôt que ChatGPT ?</summary><p>C'est l'outil que j'utilise chaque jour chez mes clients : il rédige très bien en français et il travaille directement sur vos documents. Si vous utilisez déjà ChatGPT ou Copilot, la journée se déroule avec votre outil, selon la même méthode.</p></details>
+        <details><summary>Que se passe-t-il après la journée IA ?</summary><p>Vous conservez l'outil installé, la solution en service et une fiche de synthèse des grandes étapes. Pendant 15 jours, je reste disponible pour répondre à toutes vos questions et demandes. L'abonnement à Claude est à votre nom (une vingtaine d'euros par mois, sans engagement) et le premier mois est déduit de votre facture. Pour aller plus loin, par exemple pour automatiser une tâche ou relier vos logiciels, je vous propose un devis, sans obligation.</p></details>
+        <details><summary>Combien cela coûte-t-il ?</summary><p>La journée IA dans vos locaux est à prix fixe : 350 € pour 7 heures, TVA non applicable. Pour les autres prestations, le premier échange est gratuit et sans engagement, puis chaque projet fait l'objet d'un devis fixe, établi avant de commencer. Vous connaissez le prix avant le début du travail.</p></details>
+        <details><summary>Vais-je dépendre de vous par la suite ?</summary><p>Non. Ce que j'installe vous appartient et fonctionne sur vos comptes, à votre nom. Je documente chaque livraison et je vous forme à son utilisation : si nous cessons de travailler ensemble, tout continue de fonctionner.</p></details>
+        <details><summary>Y a-t-il un abonnement ?</summary><p>Non. Vous me réglez une seule fois, pour le travail réalisé. Selon votre situation, des frais d'hébergement peuvent rester à votre charge (souvent nuls ou de quelques euros par mois, payés à l'hébergeur et non à moi). Je vous les indique par écrit avant de commencer.</p></details>
+        <details><summary>Et en cas de panne ?</summary><p>Les corrections de ce que j'ai livré sont incluses : si quelque chose ne fonctionne pas comme convenu, je le répare sans frais. Les évolutions importantes font l'objet d'un devis, toujours annoncé à l'avance.</p></details>
+        <details><summary>Mon activité est particulière : est-ce adapté à mon cas ?</summary><p>La base existe et fonctionne déjà ; je l'adapte à votre façon de travailler. Si votre besoin s'éloigne trop de mon domaine de compétence, je vous le dis franchement dès le premier échange.</p></details>
+        <details><summary>Où vont mes données ?</summary><p>Elles restent dans vos outils, sur vos comptes. Lorsqu'une IA intervient, elle est utilisée dans sa version professionnelle : vos données ne servent jamais à entraîner des modèles publics.</p></details>
+        <details><summary>Avec quels outils travaillez-vous ?</summary><p>Avec les vôtres en priorité : l'objectif est de ne pas bouleverser vos habitudes. Sur le plan technique, je travaille notamment avec n8n, Make, Zapier, Claude, OpenAI, Google Sheets, Notion, Airtable et Python.</p></details>
     </div>
 </section>
 
@@ -645,7 +656,7 @@
     <div class="wrap">
         <p class="kicker">Contact</p>
         <h2>Parlons de votre projet</h2>
-        <p class="lead">Un échange court et gratuit pour identifier ce qui vous fait perdre le plus de temps. Sans engagement. C'est moi qui réponds, sous 24 h ouvrées.</p>
+        <p class="lead">Un premier échange court et gratuit, sans engagement, pour identifier les tâches qui vous prennent le plus de temps. Je vous réponds personnellement sous 24 h ouvrées.</p>
         <div class="ctas">
             <a class="btn js-contact" href="mailto:paulgiunta@ia-lorient.fr?subject=Demande%20de%20devis">Demander un devis</a>
             <a class="btn btn-ghost" href="tel:+33652759581">06 52 75 95 81</a>
@@ -669,7 +680,7 @@
   <div class="modal">
     <button class="m-close" id="cm-close" aria-label="Fermer">&times;</button>
     <h3 id="cm-title">Vous voulez me contacter</h3>
-    <p class="m-intro" id="cm-intro">Écrivez-moi ou appelez-moi : je réponds sous 24 h ouvrées. C'est moi qui réponds, pas un standard.</p>
+    <p class="m-intro" id="cm-intro">Écrivez-moi ou appelez-moi : je vous réponds personnellement sous 24 h ouvrées.</p>
     <div class="contact-block">
       <div class="cb-row">
         <div><div class="cb-label">e-mail</div><div class="cb-val" id="cm-email">paulgiunta@ia-lorient.fr</div></div>
@@ -681,7 +692,7 @@
       </div>
     </div>
     <a class="btn m-open" id="cm-open" href="mailto:paulgiunta@ia-lorient.fr">Ouvrir mon logiciel de mail</a>
-    <p class="m-note">Si rien ne s'ouvre en cliquant, pas d'inquiétude&nbsp;: votre ordinateur n'a peut-être pas de logiciel de mail configuré. Copiez mon adresse ci-dessus et écrivez-moi depuis votre messagerie habituelle (Gmail, Outlook, etc.).</p>
+    <p class="m-note">Votre ordinateur n'a pas de logiciel de messagerie configuré&nbsp;? Copiez mon adresse ci-dessus et écrivez-moi depuis votre messagerie habituelle (Gmail, Outlook, etc.).</p>
   </div>
 </div>
 <script>
@@ -700,13 +711,13 @@
     lastFocus = document.activeElement;
     if (product) {
       var journee = product.indexOf('journée IA') !== -1;
-      title.textContent = (journee ? 'Réserver : ' : 'Devis : ') + product;
+      title.textContent = journee ? 'Réserver ' + product.charAt(0).toLowerCase() + product.slice(1) : 'Devis : ' + product;
       intro.textContent = journee
-        ? 'Dites-moi votre activité et ce qui vous prend le plus de temps, par mail ou par téléphone. Je réponds sous 24 h ouvrées pour fixer la date.'
-        : 'Dites-moi votre besoin en deux lignes, par mail ou par téléphone. Je réponds sous 24 h ouvrées, et c\'est moi directement.';
+        ? 'Indiquez-moi votre secteur d\'activité et les tâches qui vous prennent le plus de temps. Par e-mail ou par téléphone, je vous réponds sous 24 h ouvrées afin de fixer la date de notre rencontre.'
+        : 'Décrivez-moi votre besoin en quelques lignes, par e-mail ou par téléphone. Je vous réponds personnellement sous 24 h ouvrées.';
     } else {
       title.textContent = 'Vous voulez me contacter';
-      intro.textContent = 'Écrivez-moi ou appelez-moi : je réponds sous 24 h ouvrées. C\'est moi qui réponds, pas un standard.';
+      intro.textContent = 'Écrivez-moi ou appelez-moi : je vous réponds personnellement sous 24 h ouvrées.';
     }
     openBtn.setAttribute('href', mailto || ('mailto:' + email));
     copyBtn.textContent = 'Copier';
