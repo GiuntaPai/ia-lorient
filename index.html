@@ -136,7 +136,7 @@
         .onglets button { font: inherit; font-size: 16px; font-weight: 600; color: var(--doux); background: var(--surface); border: 1px solid var(--ligne); border-bottom: none; border-radius: 10px 10px 0 0; padding: 14px 26px; cursor: pointer; white-space: nowrap; position: relative; top: 1px; }
         .onglets button:hover { color: var(--texte); }
         .onglets button[aria-selected="true"] { color: var(--texte); background: var(--noir); border-top: 3px solid var(--sable); padding-top: 12px; }
-        .bio p { text-align: justify; hyphens: auto; }
+        .bio p, .bande-photo .txt p { text-align: justify; hyphens: auto; }
         .onglets .court { display: none; }
         .bande-photo { position: relative; min-height: min(80vh, 720px); display: flex; align-items: center; background: var(--noir) var(--photo) center / cover no-repeat; }
         .bande-photo h3 { font-size: clamp(34px, 3.6vw, 54px); }
@@ -484,10 +484,10 @@
 
 <section class="real-intro avec-onglets" id="realisations">
     <div class="wrap">
-        <p class="kicker">Mes offres personnalisées</p>
+        <p class="kicker">Offres personnalisées</p>
         <h2>Des solutions déjà en service chez mes clients, adaptées à votre activité</h2>
         <p class="lead">Voici des exemples de ce que j'ai déjà mis en place chez mes clients. Si l'un d'eux vous intéresse, je l'adapte à votre façon de travailler et je le déploie pour vous. Vous le payez en une seule fois et il vous appartient : le prix est fixé sur devis, avant de commencer.</p>
-        <div class="onglets" role="tablist" aria-label="Mes offres personnalisées">
+        <div class="onglets" role="tablist" aria-label="Offres personnalisées">
             <button type="button" role="tab" id="onglet-web" aria-controls="sur-le-web" aria-selected="true">Sur le web</button>
             <button type="button" role="tab" id="onglet-crm" aria-controls="crm" aria-selected="false"><span class="long">CRM et relation client</span><span class="court">CRM</span></button>
             <button type="button" role="tab" id="onglet-dev" aria-controls="developpement" aria-selected="false"><span class="long">Développement commercial</span><span class="court">Développement</span></button>
@@ -501,7 +501,7 @@
         <div class="txt">
             <p class="kicker">E-commerce · boutique Shopify</p>
             <h3>Une boutique Shopify complète, créée grâce à mes outils d'IA</h3>
-            <p>Vous me transmettez quelques documents : une page qui vous plaît, une fiche produit, le ton de votre marque. Grâce à mes développements en IA, je crée votre boutique Shopify complète : chaque produit reçoit sa fiche, une photo par couleur, et des images dont les textes sont traduits dans la langue de votre boutique.</p>
+            <p>Vous me transmettez quelques documents : une page qui vous plaît, une fiche produit, votre plateforme de marque (charte graphique et charte éditoriale). Grâce à mes développements en IA, je crée votre boutique Shopify complète : chaque produit reçoit sa fiche, une photo par couleur, et des images dont les textes sont traduits dans la langue de votre boutique.</p>
             <ul class="points">
                 <li>Pages, collections et version pour téléphone (le site s'adapte à tous les écrans), construites à partir de vos références</li>
                 <li>Fiches produits rédigées dans la langue de votre boutique</li>
@@ -524,10 +524,10 @@
         <div class="txt">
             <p class="kicker">Site web</p>
             <h3>Votre propre site web</h3>
-            <p>Un site propre et rapide, à votre nom, hébergé sur votre compte. Pas de constructeur à abonnement : un site que vous possédez pour de bon, livré avec de quoi le faire évoluer vous-même.</p>
+            <p>Un site propre et rapide, à votre nom, hébergé sur votre compte. Pas de formule à abonnement : vous possédez votre site web, livré avec des possibilités d'évolution que vous pouvez gérer en autonomie.</p>
             <ul class="points">
                 <li>Conçu à partir de votre activité réelle, pas d'un gabarit générique</li>
-                <li>Hébergé sur votre propre compte : vous gardez les clés</li>
+                <li>Hébergé sur votre propre compte : vous gardez les clés&nbsp;!</li>
                 <li>Livré avec un guide simple pour les modifications courantes</li>
             </ul>
             <a class="btn js-contact" data-product="Votre propre site web" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Votre%20propre%20site%20web">Demander un devis</a>
@@ -548,13 +548,12 @@
         <div class="txt">
             <p class="kicker">Agence commerciale · CRM</p>
             <h3>Un suivi commercial qui se met à jour seul</h3>
-            <p>Appels, ventes et tableaux de bord par commercial se mettent à jour tout seuls. Et sur la fiche de chaque client, dans GoHighLevel, des boutons pour changer un statut, enregistrer une action ou lancer un suivi : un clic, au lieu des allers-retours et des copier-coller.</p>
+            <p>Appels, ventes et tableaux de bord par commercial se mettent à jour automatiquement. La fiche de chaque client peut être modifiée et enrichie de nouvelles informations, en autonomie et en un seul clic, au lieu des allers-retours et des copier-coller.</p>
             <ul class="points">
                 <li>Un reporting fiable en temps réel, par commercial</li>
-                <li>Installé dans votre compte GoHighLevel, sans changer d'outil</li>
-                <li>Déjà en service chez un client : ce n'est pas un prototype</li>
+                <li>Possibilité de configurer votre CRM avec une solution d'IA complémentaire</li>
             </ul>
-            <a class="btn js-contact" data-product="Suivi commercial et boutons GoHighLevel" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20commercial%20et%20GoHighLevel">Demander un devis</a>
+            <a class="btn js-contact" data-product="Suivi commercial automatisé" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20commercial%20automatis%C3%A9">Demander un devis</a>
         </div>
     </div>
 </section>
@@ -567,15 +566,15 @@
 <section class="bande-photo" style="--photo: url('images/real-crm.webp')" aria-label="Le CRM qui vous dit quoi faire le matin">
     <div class="wrap">
         <div class="txt">
-            <p class="kicker">Conseil · HubSpot</p>
+            <p class="kicker">Conseil · CRM</p>
             <h3>Le CRM qui vous dit quoi faire le matin</h3>
-            <p>Vous ouvrez votre CRM et tout est déjà là : qui relancer aujourd'hui, pourquoi ce contact compte, où en est l'échange, quand vous lui avez écrit pour la dernière fois. Plus de listes Excel ni de mémoire : la prochaine étape ne se perd plus.</p>
+            <p>Vous ouvrez votre CRM et tout est déjà là : qui relancer aujourd'hui, pourquoi ce contact compte, où en est l'échange, quand vous lui avez écrit pour la dernière fois… Plus de listes Excel ni de mémoire à consulter.</p>
             <ul class="points">
-                <li>Vos contacts rangés par groupes, avec la raison de leur présence</li>
+                <li>Vos contacts rangés par catégorie</li>
                 <li>Un tableau du matin : tâches du jour, réponses à traiter, opportunités qui dorment</li>
-                <li>Vos mails suivis tout seuls, un pipeline clair</li>
+                <li>Le suivi de vos e-mails et un pipeline clair</li>
             </ul>
-            <a class="btn js-contact" data-product="CRM du matin (HubSpot)" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20CRM%20HubSpot">Demander un devis</a>
+            <a class="btn js-contact" data-product="CRM du matin" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20CRM%20du%20matin">Demander un devis</a>
         </div>
     </div>
 </section>
@@ -585,11 +584,10 @@
         <div class="txt">
             <p class="kicker">Coaching · suivi client automatisé</p>
             <h3>Pour les coachs : le suivi de vos clients, automatisé</h3>
-            <p>Dès qu'un nouveau client s'inscrit, il reçoit sur WhatsApp un programme personnalisé, mis en page à vos couleurs, puis un bilan chaque semaine. Vous accompagnez davantage de clients sans y consacrer vos soirées.</p>
+            <p>Dès qu'un nouveau client s'inscrit, il reçoit votre programme personnalisé, mis en page à vos couleurs, puis un bilan hebdomadaire. Vous accompagnez mieux vos clients et vous gagnez du temps.</p>
             <ul class="points">
-                <li>Programmes et bilans rédigés par l'IA selon votre méthode, et relus avant chaque envoi</li>
-                <li>Documents PDF à vos couleurs, envoyés au bon client</li>
-                <li>Déjà en service chez un coach : ce n'est pas un prototype</li>
+                <li>Programmes et bilans rédigés par l'IA selon votre méthode, avec une relecture avant chaque envoi</li>
+                <li>Documents PDF conformes à votre charte graphique, envoyés aux bons destinataires</li>
             </ul>
             <a class="btn js-contact" data-product="Suivi client pour coachs" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Suivi%20client%20pour%20coachs">Demander un devis</a>
         </div>
@@ -597,19 +595,19 @@
 </section>
 <section class="captures une" aria-label="Capture du suivi client pour coachs">
     <div class="wrap">
-        <figure><img src="galerie/04a_coach_whatsapp_pdf.webp" srcset="galerie/04a_coach_whatsapp_pdf_m.webp 960w, galerie/04a_coach_whatsapp_pdf.webp 1920w" sizes="(max-width: 900px) 85vw, 70vw" alt="Conversation WhatsApp d'un coach fictif et programme personnalisé en PDF" loading="lazy"><figcaption>Le programme part sur WhatsApp, le bilan revient le vendredi (exemple fictif)</figcaption></figure>
+        <figure><img src="galerie/04a_coach_whatsapp_pdf.webp" srcset="galerie/04a_coach_whatsapp_pdf_m.webp 960w, galerie/04a_coach_whatsapp_pdf.webp 1920w" sizes="(max-width: 900px) 85vw, 70vw" alt="Conversation WhatsApp d'un coach fictif et programme personnalisé en PDF" loading="lazy"><figcaption>Le programme est envoyé au client, le bilan revient le vendredi (exemple fictif)</figcaption></figure>
     </div>
 </section>
 </div>
 
 <div class="panneau" id="developpement" role="tabpanel" aria-labelledby="onglet-dev">
-<section class="bande-photo" style="--photo: url('images/real-prospection.webp')" aria-label="Une machine de prospection">
+<section class="bande-photo" style="--photo: url('images/real-prospection.webp')" aria-label="Un outil de prospection efficace">
     <div class="wrap">
         <div class="txt">
             <p class="kicker">Prospection</p>
-            <h3>Une machine de prospection</h3>
-            <p>Identification des entreprises ciblées, recherche et vérification des contacts, préparation des envois. Un flux régulier de prospects qualifiés, sans passer des heures à chercher, et du temps pour vous concentrer sur la vente.</p>
-            <a class="btn js-contact" data-product="Machine de prospection" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Prospection">Demander un devis</a>
+            <h3>Un outil de prospection efficace</h3>
+            <p>Identification des entreprises ciblées, recherche et vérification des contacts, préparation des envois. Un flux régulier de prospects qualifiés : vous gagnez du temps pour vous consacrer à la vente proprement dite.</p>
+            <a class="btn js-contact" data-product="Outil de prospection" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20Prospection">Demander un devis</a>
         </div>
     </div>
 </section>
@@ -619,7 +617,6 @@
     <div class="wrap">
         <p class="kicker">Sur mesure</p>
         <h2>Ce que je mets aussi en place</h2>
-        <p class="lead">Je pars toujours de votre besoin réel, jamais d'un outil à la mode.</p>
         <div class="grille">
             <div><b>CRM sur mesure</b><span>Suivi de vos clients, prospects et relances. Tout au même endroit, mis à jour automatiquement.</span></div>
             <div><b>Communication professionnelle</b><span>Factures, devis, bons de commande, mails de confirmation et accusés de réception, envoyés sans vous.</span></div>
