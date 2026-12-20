@@ -331,7 +331,32 @@
         }
             .lien-linkedin { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
         .lien-linkedin .logo-in { color: #0A66C2; background: #fff; border-radius: 3px; }
-    </style>
+    
+/* Les trois portes en tête de page, la grille des petites automatisations, le panneau sans photo (20/12/2026) */
+.portes { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--noir); border-bottom: 1px solid var(--ligne); }
+.porte { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 40px clamp(28px, 4vw, 64px) 38px; color: inherit; text-decoration: none; background: var(--noir); border-right: 1px solid var(--ligne); transition: background .2s ease; }
+.porte:last-child { border-right: 0; }
+.porte::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--sable); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+.porte:hover, .porte:focus-visible { background: var(--surface); outline: none; }
+.porte:hover::before, .porte:focus-visible::before { transform: scaleX(1); }
+.porte .pic { width: 34px; height: 34px; fill: none; stroke: var(--sable); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.porte h2 { font-size: clamp(24px, 2.1vw, 31px); line-height: 1.15; margin: 0; color: var(--texte); }
+.porte p { color: var(--doux); font-size: 16.5px; line-height: 1.55; margin: 0; max-width: 46ch; }
+.porte .prix { font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--sable-clair); margin-top: auto; padding-top: 6px; }
+.porte .suite { color: var(--sable); font-weight: 600; border-bottom: 1px solid currentColor; align-self: flex-start; }
+@media (prefers-reduced-motion: reduce) { .porte, .porte::before { transition: none; } }
+.offres .lead { max-width: 760px; margin-top: 14px; }
+.offres .grille { grid-template-columns: repeat(2, 1fr); }
+.offres .ctas { margin-top: 34px; }
+.bande-photo.sans-photo { background: linear-gradient(120deg, var(--noir) 0%, var(--surface) 100%); }
+@media (max-width: 860px) {
+  .portes { grid-template-columns: 1fr; }
+  .porte { border-right: 0; border-bottom: 1px solid var(--ligne); padding: 22px 24px; gap: 8px; }
+  .porte p:not(.prix) { display: none; }
+  .porte .pic { width: 28px; height: 28px; }
+  .offres .grille { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body>
 
@@ -344,23 +369,48 @@
             <a href="#sur-le-web">Sur le web</a>
             <a href="#crm">CRM</a>
             <a href="#developpement">Développement commercial</a>
+            <a href="#petites">Petites automatisations</a>
             <a href="#questions">FAQ</a>
         </nav>
-        <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
+        <a class="btn js-contact" data-product="Rendez-vous pour un devis" href="mailto:paulgiunta@ia-lorient.fr?subject=Rendez-vous%20pour%20un%20devis">Prendre rendez-vous</a>
     </div>
 </header>
+
+<section class="portes" id="portes" aria-label="Trois façons de travailler ensemble">
+    <a class="porte" href="#realisations">
+        <svg class="pic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+        <h2>Un système complet</h2>
+        <p>Un outil déjà en service chez mes clients, adapté à votre activité&nbsp;: boutique en ligne, CRM, factures rangées dans Pennylane, suivi de vos clients.</p>
+        <p class="prix">Sur devis, payé une fois, il vous appartient</p>
+        <span class="suite">Voir le catalogue</span>
+    </a>
+    <a class="porte" href="#petites">
+        <svg class="pic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+        <h2>Une petite automatisation</h2>
+        <p>Une seule tâche qui vous prend du temps chaque semaine, faite à votre place&nbsp;: vos factures envoyées dans Pennylane, vos photos produits prêtes pour Shopify.</p>
+        <p class="prix">Des prix adaptés aux TPE et PME de Lorient</p>
+        <span class="suite">Voir des exemples</span>
+    </a>
+    <a class="porte" href="#journee">
+        <svg class="pic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h2>Une journée de formation</h2>
+        <p>Je forme votre équipe dans vos locaux, qu'elle compte 4 ou 100 personnes&nbsp;: en fin de journée, chacun sait s'en servir.</p>
+        <p class="prix">350&nbsp;€ la journée, le même prix pour toute l'équipe</p>
+        <span class="suite">Voir la journée</span>
+    </a>
+</section>
 
 <section class="hero" id="qui">
     <div class="wrap">
         <div class="hero-txt">
-            <p class="kicker">Lorient · formation IA · 1&nbsp;journée dans vos locaux</p>
-            <h1>Formation IA à Lorient, en une journée dans vos locaux.</h1>
-            <p class="lead">Je me déplace dans votre entreprise et j'installe Claude ou ChatGPT sur vos postes de travail. Nous l'activons ensemble pour automatiser les tâches répétitives de votre choix. En fin de journée, vous savez vous en servir de manière autonome. Cette prestation vous est facturée 350&nbsp;€, TVA non applicable, pour une journée de 7 heures et jusqu'à 4 collaborateurs.</p>
-            <div class="ctas">
-                <a class="btn js-contact" data-product="La journée IA dans vos locaux" href="mailto:paulgiunta@ia-lorient.fr?subject=La%20journ%C3%A9e%20IA%20dans%20vos%20locaux">Réserver une journée</a>
-                <a class="btn btn-ghost" href="#realisations">Et pour automatiser ensuite</a>
-            </div>
-            <p class="preuve"><span class="etoiles" aria-hidden="true">★★★★★</span> <a href="https://www.upwork.com/freelancers/~013a14ee137dd608b3" target="_blank" rel="noopener">5 avis sur Upwork, tous à 5 sur 5 · Top Rated</a></p>
+                <p class="kicker">Lorient, Morbihan et Bretagne</p>
+                <h1>Automatisation et formation IA à Lorient.</h1>
+                <p class="lead">Restaurant, commerce, cabinet, artisan ou coach&nbsp;: je code moi-même les outils qui font votre travail répétitif, et je forme vos équipes à s'en servir. Je pars de votre façon de travailler, et nous fixons le prix ensemble avant de commencer.</p>
+                <div class="ctas">
+                    <a class="btn js-contact" data-product="Rendez-vous pour un devis" href="mailto:paulgiunta@ia-lorient.fr?subject=Rendez-vous%20pour%20un%20devis">Prendre rendez-vous pour un devis</a>
+                    <a class="btn btn-ghost" href="#realisations">Voir le catalogue</a>
+                </div>
+                <p class="preuve"><span class="etoiles" aria-hidden="true">★★★★★</span> <a href="https://www.upwork.com/freelancers/~013a14ee137dd608b3" target="_blank" rel="noopener">5 avis sur Upwork, tous à 5 sur 5 · Top Rated</a></p>
             <p class="joindre">Réponse sous 24 h ouvrées · <a href="tel:+33652759581">06 52 75 95 81</a> · <a class="js-contact" href="mailto:paulgiunta@ia-lorient.fr">paulgiunta@ia-lorient.fr</a> · <a class="lien-linkedin" href="https://www.linkedin.com/in/paul-giunta-pro/" target="_blank" rel="noopener"><svg class="logo-in" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></p>
         </div>
         <figure class="portrait">
@@ -405,7 +455,7 @@
                 <p class="montant">350 €<small>la journée de 7 heures, prix fixe</small></p>
                 <ul>
                     <li><b>Dans vos locaux</b>, sur vos postes de travail, à Lorient et dans le Pays de Lorient</li>
-                    <li><b>Seul ou en équipe</b>, jusqu'à 4 collaborateurs</li>
+                    <li><b>Seul ou en équipe</b>, de 1 à 100 personnes, au même prix</li>
                     <li><b>Premier mois de Claude offert</b> (l'IA de la société Anthropic), déduit de votre facture</li>
                     <li><b>15 jours de suivi</b>, soit deux semaines après la journée, pour répondre à toutes vos questions</li>
                 </ul>
@@ -439,7 +489,7 @@
         </div>
         <div class="photos">
             <figure><img src="images/journee-atelier.webp" alt="Un menuisier à son établi, devant son ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Dans votre atelier, votre boutique ou votre bureau : nous travaillons sur votre poste.</figcaption></figure>
-            <figure><img src="images/journee-equipe.webp?v=20261204" alt="Quatre collègues d'une petite entreprise, deux femmes et deux hommes, autour d'un ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Seul ou avec votre équipe, jusqu'à 4 collaborateurs.</figcaption></figure>
+            <figure><img src="images/journee-equipe.webp?v=20261204" alt="Quatre collègues d'une petite entreprise, deux femmes et deux hommes, autour d'un ordinateur portable" width="1200" height="800" loading="lazy"><figcaption>Seul ou avec toute votre équipe, au même prix.</figcaption></figure>
         </div>
         <h3>Le déroulé d'une journée type</h3>
         <ol class="etapes">
@@ -493,6 +543,7 @@
             <button type="button" role="tab" id="onglet-web" aria-controls="sur-le-web" aria-selected="true">Sur le web</button>
             <button type="button" role="tab" id="onglet-crm" aria-controls="crm" aria-selected="false"><span class="long">CRM et relation client</span><span class="court">CRM</span></button>
             <button type="button" role="tab" id="onglet-dev" aria-controls="developpement" aria-selected="false"><span class="long">Développement commercial</span><span class="court">Développement</span></button>
+            <button type="button" role="tab" id="onglet-gestion" aria-controls="gestion" aria-selected="false"><span class="long">Restaurants et gestion</span><span class="court">Gestion</span></button>
         </div>
     </div>
 </section>
@@ -615,18 +666,42 @@
 </section>
 </div>
 
-<section class="offres">
-    <div class="wrap">
-        <p class="kicker">Sur mesure</p>
-        <h2>Ce que je mets aussi en place</h2>
-        <div class="grille">
-            <div><b>CRM sur mesure</b><span>Suivi de vos clients, prospects et relances. Tout au même endroit, mis à jour automatiquement.</span></div>
-            <div><b>Communication professionnelle</b><span>Factures, devis, bons de commande, mails de confirmation et accusés de réception, envoyés sans vous.</span></div>
-            <div><b>Tableaux de bord</b><span>Vos chiffres se mettent à jour tout seuls. Un coup d'œil suffit pour savoir où vous en êtes.</span></div>
-            <div><b>Connexion entre outils</b><span>Vos logiciels communiquent entre eux. Plus besoin de copier-coller d'un outil à l'autre.</span></div>
-            <div><b>Intelligence artificielle</b><span>Qualification de prospects, génération de contenu, analyse de données. L'IA au service de votre activité, sans le jargon.</span></div>
-            <div><b>Alertes intelligentes</b><span>Soyez prévenu quand un contrat expire, un paiement est en retard ou un client revient.</span></div>
+<div class="panneau" id="gestion" role="tabpanel" aria-labelledby="onglet-gestion">
+    <section class="bande-photo sans-photo" aria-label="Factures fournisseurs rangées dans Pennylane">
+        <div class="wrap">
+            <div class="txt">
+                <p class="kicker">Restaurant, factures et comptabilité</p>
+                <h3>Les factures de vos fournisseurs, rangées seules dans Pennylane</h3>
+                <p>Chaque jour, mes outils vont chercher les factures de vos fournisseurs dans vos boîtes mail et sur leurs sites, les archivent par semaine et par fournisseur, et déposent dans Pennylane celles qui n'y sont pas encore. Votre comptable reçoit un rapport chaque matin, et votre équipe pose ses questions à un assistant, dans un groupe Telegram.</p>
+                <ul class="points">
+                    <li>Sept sources reliées dans un restaurant de Lorient&nbsp;: sites des fournisseurs et boîtes mail</li>
+                    <li>Rien en double&nbsp;: une facture déjà dans Pennylane, même photographiée par le gérant, n'est jamais renvoyée</li>
+                    <li>Un assistant qui répond à l'équipe&nbsp;: «&nbsp;la facture Metro du 14 est-elle arrivée&nbsp;?&nbsp;»</li>
+                </ul>
+                <a class="btn js-contact" data-product="Factures fournisseurs vers Pennylane" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20factures%20fournisseurs%20vers%20Pennylane">Demander un devis</a>
+            </div>
         </div>
+    </section>
+</div>
+
+<section class="offres" id="petites">
+    <div class="wrap">
+        <p class="kicker">À la carte</p>
+        <h2>Une petite automatisation, pour une seule tâche</h2>
+        <p class="lead">Pas besoin d'un système complet pour gagner du temps. Chacune de ces tâches tourne déjà chez un de mes clients&nbsp;; je l'adapte à vos outils, à un prix pensé pour les TPE et PME de Lorient, pour que l'automatisation vous soit accessible.</p>
+        <div class="grille">
+            <div><b>Factures fournisseurs dans Pennylane</b><span>Récupérées dans vos mails et sur les sites de vos fournisseurs, rangées, puis déposées dans Pennylane sans doublon.</span></div>
+            <div><b>Un rapport chaque matin</b><span>Ce qui est arrivé la veille, envoyé sur Telegram ou par mail, lisible en trente secondes.</span></div>
+            <div><b>Un assistant pour votre équipe</b><span>Il répond dans votre groupe Telegram aux questions sur vos factures, en relisant tout avant de répondre.</span></div>
+            <div><b>Photos produits pour Shopify</b><span>Pour chaque couleur, une photo du produit seul sur fond neutre et une photo du produit porté.</span></div>
+            <div><b>Fiches produits rédigées</b><span>Dans la langue de votre boutique, à partir de vos références.</span></div>
+            <div><b>Formulaire vers votre équipe</b><span>Chaque réponse à votre formulaire arrive dans Slack ou dans votre tableau, sans copier-coller.</span></div>
+            <div><b>Message de bienvenue</b><span>Un WhatsApp ou un mail envoyé à chaque nouveau client, au bon moment.</span></div>
+            <div><b>Sauvegarde chaque nuit</b><span>Vos données copiées et chiffrées chaque nuit, hors de votre ordinateur.</span></div>
+            <div><b>Rendez-vous analysés</b><span>Après chaque rendez-vous enregistré, son compte rendu et ses chiffres arrivent dans vos documents.</span></div>
+            <div><b>E-mails de prospects</b><span>Les adresses de vos futurs clients trouvées et vérifiées, prêtes pour votre prospection.</span></div>
+        </div>
+        <div class="ctas"><a class="btn js-contact" data-product="Petite automatisation" href="mailto:paulgiunta@ia-lorient.fr?subject=Devis%20%3A%20une%20petite%20automatisation">Demander un devis pour une tâche</a></div>
     </div>
 </section>
 
