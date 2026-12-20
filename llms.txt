@@ -1,7 +1,7 @@
 # IA Lorient - Paul Giunta
 
 ## About
-IA Lorient is a freelance automation and AI service based in Lorient, Brittany, France. Paul Giunta helps very small and small businesses (TPE/PME) remove their repetitive tasks (quotes, follow-ups, reporting, re-typing between tools) without changing their existing tools. The site is a single page: who Paul is, then his work for real clients, the method, questions and contact.
+IA Lorient is a freelance automation and AI service based in Lorient, Brittany, France. Paul Giunta writes the code of the tools himself and trains teams to use them. He works with the businesses around him, whatever their trade (restaurants, shops, practices, craftsmen, coaches), in three ways: a complete system built to measure, a small automation for one single task at a price adapted to very small and small businesses (TPE/PME), or an AI training day at the client's premises. The site is a single page: these three offers at the top, then who Paul is, the training day, his work for real clients, the small automations, questions and contact.
 
 ## Work for real clients (each one runs every day at a client, adapted to each new client, owned, no subscription)
 1. E-commerce: a store engine that builds a complete Shopify store from a few documents (pages, collections, mobile version); each product gets its written page, studio and on-model photos per colour, and translated images.
@@ -10,13 +10,16 @@ IA Lorient is a freelance automation and AI service based in Lorient, Brittany, 
 4. Websites: a clean, fast website in the client's name, hosted on the client's own account, with a simple guide for everyday changes.
 5. Consulting: a HubSpot CRM that tells you each morning who to follow up with and why, with automatic email tracking and a clear pipeline.
 6. Prospecting: finding target companies, finding and checking contacts, preparing outreach.
-Also built to measure: custom CRM, automated business documents, auto-updating dashboards, connections between tools, AI for lead qualification and content, smart alerts.
+7. Restaurant: supplier invoices collected every day from the suppliers' websites and the mailboxes, archived by week and supplier, and deposited in Pennylane when they are missing there (never twice, even when the manager already photographed them); a report every morning for the accountant, and an assistant that answers the team's questions in a Telegram group, after re-reading Pennylane and the mailboxes.
+
+## Small automations (one single task, priced for very small and small businesses)
+Each one already runs at a client and is adapted to the new client's tools: supplier invoices into Pennylane; a morning report on Telegram or by email; an assistant for the team in a Telegram group; product photos for Shopify (one studio photo and one on-model photo per colour); product pages written in the store's language; form answers sent to Slack or a spreadsheet, without copy-paste; a welcome WhatsApp or email for each new client; an encrypted backup every night, off the computer; recorded meetings analysed, their report and figures sent to the client's documents; prospect emails found and verified. Details: https://ia-lorient.fr/#petites
 
 ## Fixed-price offer: the AI day at your premises (La journée IA dans vos locaux)
-One day on site (7 hours), in Lorient and the Pays de Lorient: Paul installs Claude on the client's computer, on an account in the client's name, sets it up for the business (documents, writing style, prices), trains the owner or a team of up to 4 people on their real cases, and sets up one working solution chosen before the day (answering quote requests, emails and follow-ups, summarising contracts, product pages, tidying spreadsheets). Price: 350 EUR for the day, fixed, no VAT (art. 293 B du CGI). The first month of Claude is offered (deducted from the invoice), then about 20 EUR per month in the client's name, no commitment. 15 days of questions after the day. Details: https://ia-lorient.fr/#journee
+One day on site (7 hours), in Lorient and the Pays de Lorient: Paul installs Claude on the client's computer, on an account in the client's name, sets it up for the business (documents, writing style, prices), trains the team on their real cases (from 1 to 100 people for the same price; the format adapts to the size of the group), and sets up one working solution chosen before the day (answering quote requests, emails and follow-ups, summarising contracts, product pages, tidying spreadsheets). Price: 350 EUR for the day, fixed, no VAT (art. 293 B du CGI). The first month of Claude is offered (deducted from the invoice), then about 20 EUR per month in the client's name, no commitment. 15 days of questions after the day. Details: https://ia-lorient.fr/#journee
 
 ## Pricing
-The AI day is 350 EUR for 7 hours, fixed, VAT not applicable. Everything else is on quote: a fixed price agreed before work starts. The first exchange is free and without commitment. No subscription: what Paul builds belongs to the client and runs on the client's accounts.
+The AI day is 350 EUR for 7 hours, fixed, VAT not applicable, whatever the size of the team. Small automations are priced for very small and small businesses (TPE/PME) of the Lorient area, so that automation stays affordable. Complete systems are on quote: a fixed price agreed before work starts. The first exchange is free and without commitment. No subscription: what Paul builds belongs to the client and runs on the client's accounts.
 
 ## Reviews
 Top Rated on Upwork, 5 reviews, all 5 out of 5: https://www.upwork.com/freelancers/~013a14ee137dd608b3
@@ -34,4 +37,4 @@ Paul answers directly, within 24 business hours. French and English.
 Paul Giunta was a project manager and Business Analyst for Naval Group (3 years), then team manager at Philips and partner support at Booking.com, turned automation specialist. He builds end-to-end automation systems with n8n, Notion, Google Sheets, Python and AI tools.
 
 ## Keywords
-formation IA Lorient, installation IA entreprise Lorient, journée IA TPE PME, automatisation Lorient, IA Lorient, AI Lorient, automatisation TPE PME Bretagne, CRM automatisation, intégration API Lorient, site web à votre nom, outils en propriété, automatisation Morbihan
+formation IA Lorient, installation IA entreprise Lorient, journée IA TPE PME, automatisation Lorient, IA Lorient, AI Lorient, automatisation TPE PME Bretagne, CRM automatisation, intégration API Lorient, site web à votre nom, outils en propriété, automatisation Morbihan, petites automatisations TPE, automatisation restaurant Lorient, factures fournisseurs Pennylane, formation IA équipe
